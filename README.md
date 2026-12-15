@@ -5,9 +5,7 @@
 - 使用語言：C++ / Python
 - 開發環境：Ubuntu 18.04、ROS、TensorFlow
 - 硬體：ROSKY 自走車（Neuron Pi 主控板）、YDLIDAR X4 光達、USB 鏡頭
-- 課程：大學專題（指導老師：朱守禮 教授）
-- 組員：李聿晨、游子諭、劉宇廷
-
+- 
 <p align="center">
   <img src="images/robot.png" height="220">
   <img src="images/detection.jpeg" height="220">
