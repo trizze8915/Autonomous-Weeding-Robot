@@ -59,6 +59,15 @@
 - 用鍵盤操控 ROSKY 移動，同時在 **Rviz** 上確認掃描狀況
 - 實作時調整了 YDLIDAR X4 驅動的參數：Baudrate 改為 128000，並修正 `time_increment` 與 `scan_increment` 的時間單位，LaserScan 資料才能正確傳出
 
+<p align="center">
+  <img src="fig/gmapping.png" height="220">
+</p>
+<p align="center">
+  <img src="fig/gmapping_2.png" height="220">
+</p>
+<p align="center"><em>ROSKY 自走車　</em></p>
+
+
 ### 自動導航（Navigation）
 
 - **global_planner**：依照建好的地圖（global costmap）規劃從起點到終點的整體路徑
