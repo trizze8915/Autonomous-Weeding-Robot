@@ -10,10 +10,8 @@
 
 <p align="center">
   <img src="fig/Rosky.png" height="220">
-  <img src="fig/detection.jpeg" height="220">
-  <img src="fig/navigation.png" height="220">
 </p>
-<p align="center"><em>左：ROSKY 自走車　中：雜草辨識結果　右：Rviz 中的導航路徑規劃</em></p>
+<p align="center"><em>ROSKY 自走車　</em></p>
 
 ---
 
