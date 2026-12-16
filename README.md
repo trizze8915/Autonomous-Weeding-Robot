@@ -102,6 +102,12 @@
 | mAP（大型物件） | 約 0.7 |
 | 各類別辨識率（混淆矩陣） | > 0.8 |
 
+<p align="center">
+  <img src="fig/detect.png" height="220">
+  <img src="fig/detect2.png" height="220">
+</p>
+<p align="center"><em>左：作物(玉米)辨識結果	   右：雜草辨識結果　</em></p>
+
 ## 3. 邊緣裝置部署
 
 - 把模型移植到 ROSKY 的 **Neuron Pi** 主控板，搭配鏡頭進行辨識
