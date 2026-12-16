@@ -7,7 +7,7 @@
 - 硬體：ROSKY 自走車（Neuron Pi 主控板）、YDLIDAR X4 光達、USB 鏡頭
 
 <p align="center">
-  <img src="images/robot.png" height="220">
+  <img src="fig/Rosky.png" height="220">
   <img src="images/detection.jpeg" height="220">
   <img src="images/navigation.png" height="220">
 </p>
