@@ -63,7 +63,7 @@
   <img src="fig/gmapping.png" height="220">
   <img src="fig/gmapping_2.png" height="220">
 </p>
-<p align="center"><em>左：Terminal顯示Gmapping的即時資訊	右：Rviz顯示Gmapping的掃描地圖　</em></p>
+<p align="center"><em>左：Gmapping的即時資訊	   右：Gmapping的掃描地圖(Rviz)　</em></p>
 
 
 ### 自動導航（Navigation）
