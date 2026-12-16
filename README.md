@@ -2,7 +2,7 @@
 
 基於 **ROS** 與 **深度學習** 的自動除草機器人。機器人用光達建立地圖並自動導航，再用前方鏡頭辨識雜草與玉米，找到雜草後移動到旁邊進行去除。
 
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![ROS](https://img.shields.io/badge/ROS-22314E?logo=ros&logoColor=white)
+![C](https://img.shields.io/badge/language-C-blue) ![Python](https://img.shields.io/badge/language-Python-yellow) ![ROS](https://img.shields.io/badge/framework-ROS-22314E)
 
 - 使用語言：C++ / Python
 - 開發環境：Ubuntu 18.04、ROS、TensorFlow
