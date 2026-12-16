@@ -72,6 +72,12 @@
 - **local_planner**：依照 LIDAR 即時掃描的資訊（local costmap）微調路徑、閃避臨時障礙物，測試了 **TEB** 和 **DWA** 兩種演算法
 - **AMCL**：用粒子濾波定位車體目前的位置
 
+<p align="center">
+  <img src="fig/navagation.png" height="440">
+</p>
+<p align="center"><em>Rviz 顯示Navigation 的路徑規劃( 淡綠色的線 )</em></p>
+
+
 ## 2. 雜草與玉米辨識模型
 
 ### 資料集製作
