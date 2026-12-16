@@ -73,7 +73,7 @@
 - **AMCL**：用粒子濾波定位車體目前的位置
 
 <p align="center">
-  <img src="fig/navagation.png" height="440">
+  <img src="fig/Navagation.png" height="440">
 </p>
 <p align="center"><em>Rviz 顯示Navigation 的路徑規劃( 淡綠色的線 )</em></p>
 
