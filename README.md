@@ -103,8 +103,8 @@
 | 各類別辨識率（混淆矩陣） | > 0.8 |
 
 <p align="center">
-  <img src="fig/detect.jpg" height="330">
-  <img src="fig/detect2.jpg" height="330">
+  <img src="fig/detect.jpg" height="660">
+  <img src="fig/detect2.jpg" height="660">
 </p>
 <p align="center"><em>左：作物(玉米)辨識結果	   右：雜草辨識結果　</em></p>
 
